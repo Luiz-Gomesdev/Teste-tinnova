@@ -39,8 +39,8 @@ API REST para gerenciamento de veículos, desenvolvida como parte de um desafio 
 
 1.  **Clone o repositório:**
     ```bash
-    git clone https://github.com/seu-usuario/veiculo-api.git
-    cd veiculo-api
+    git clone https://github.com/Luiz-Gomesdev/Teste-tinnova.git
+    cd Teste-tinnova
     ```
 
 2.  **Compile e empacote o projeto:**
