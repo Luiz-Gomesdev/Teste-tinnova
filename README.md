@@ -1,6 +1,6 @@
 # Veículo API
 
-API REST para gerenciamento de veículos, desenvolvida como parte de um desafio técnico para desenvolvedor Java Sênior.
+API REST para gerenciamento de veículos, desenvolvida como parte de um desafio técnico para desenvolvedor Java Pleno.
 
 ## 🚀 Tecnologias Utilizadas
 
@@ -64,6 +64,8 @@ A API estará disponível em `http://localhost:8080`.
 Após iniciar a aplicação, acesse a documentação interativa em:
 
 👉 **[http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html)**
+
+![img.png](img.png)
 
 ## 🧪 Testes
 

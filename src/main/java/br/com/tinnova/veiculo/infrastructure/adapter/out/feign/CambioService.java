@@ -28,7 +28,6 @@ public class CambioService implements CambioPort {
             String bid = response.get("USDBRL").get("bid");
             return new BigDecimal(bid);
         }
-        // Lançar exceção para ativar o Circuit Breaker se a resposta for inválida
         throw new RuntimeException("Resposta inválida da AwesomeAPI");
     }
 

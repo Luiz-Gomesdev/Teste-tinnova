@@ -34,7 +34,8 @@ public class SecurityConfig {
         http
                 .csrf(AbstractHttpConfigurer::disable)
                 .authorizeHttpRequests(req -> req
-                        .requestMatchers("/auth/**", "/h2-console/**", "/swagger-ui/**", "/v3/api-docs/**").permitAll()
+                        .requestMatchers("/", "/error", "/favicon.ico", "/auth/**", "/h2-console/**",
+                                "/swagger-ui/**", "/swagger-ui.html", "/v3/api-docs/**", "/webjars/**").permitAll()
                         .requestMatchers(HttpMethod.GET, "/veiculos/**").hasAnyRole(userRole, adminRole)
                         .requestMatchers(HttpMethod.POST, "/veiculos/**").hasRole(adminRole)
                         .requestMatchers(HttpMethod.PUT, "/veiculos/**").hasRole(adminRole)
